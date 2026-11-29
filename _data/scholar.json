@@ -1,14 +1,14 @@
 {
   "user": "XsLi7CAAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=XsLi7CAAAAAJ&hl=en",
-  "updated": "2026-11-25",
+  "updated": "2026-11-29",
   "publications": [
     {
       "title": "Planbench: An extensible benchmark for evaluating large language models on planning and reasoning about change",
       "authors": "Karthik Valmeekam, Matthew Marquez, A. Olmo, Sarath Sreedharan, Subbarao Kambhampati",
       "venue": "Advances in Neural Information Processing Systems 36, 38975-38987",
       "year": 2023,
-      "citations": 673,
+      "citations": 680,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XsLi7CAAAAAJ&pagesize=100&citation_for_view=XsLi7CAAAAAJ:zYLM7Y9cAGgC",
       "paper_url": "https://doi.org/10.52202/075280-1693",
       "pdf_url": "https://doi.org/10.52202/075280-1693",
@@ -19,7 +19,7 @@
       "authors": "K Valmeekam, A Olmo, S Sreedharan, S Kambhampati",
       "venue": "NeurIPS 2022 Foundation Models for Decision Making Workshop",
       "year": 2022,
-      "citations": 615,
+      "citations": 619,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XsLi7CAAAAAJ&pagesize=100&citation_for_view=XsLi7CAAAAAJ:2osOgNQ5qMEC"
     },
     {
