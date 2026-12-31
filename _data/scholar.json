@@ -1,14 +1,14 @@
 {
   "user": "XsLi7CAAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=XsLi7CAAAAAJ&hl=en",
-  "updated": "2026-11-30",
+  "updated": "2026-12-31",
   "publications": [
     {
       "title": "Planbench: An extensible benchmark for evaluating large language models on planning and reasoning about change",
       "authors": "Karthik Valmeekam, Matthew Marquez, A. Olmo, Sarath Sreedharan, Subbarao Kambhampati",
       "venue": "Advances in Neural Information Processing Systems 36, 38975-38987",
       "year": 2023,
-      "citations": 680,
+      "citations": 713,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XsLi7CAAAAAJ&pagesize=100&citation_for_view=XsLi7CAAAAAJ:zYLM7Y9cAGgC",
       "paper_url": "https://doi.org/10.52202/075280-1693",
       "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/7a92bcdede88c7afd108072faf5485c8-Paper-Datasets_and_Benchmarks.pdf",
@@ -19,7 +19,7 @@
       "authors": "K Valmeekam, A Olmo, S Sreedharan, S Kambhampati",
       "venue": "NeurIPS 2022 Foundation Models for Decision Making Workshop",
       "year": 2022,
-      "citations": 620,
+      "citations": 626,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XsLi7CAAAAAJ&pagesize=100&citation_for_view=XsLi7CAAAAAJ:2osOgNQ5qMEC"
     },
     {
@@ -27,7 +27,7 @@
       "authors": "Karthik Valmeekam, Sarath Sreedharan, Matthew Marquez, A. Olmo, Subbarao Kambhampati",
       "venue": "arXiv preprint arXiv:2302.06706",
       "year": 2023,
-      "citations": 150,
+      "citations": 152,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XsLi7CAAAAAJ&pagesize=100&citation_for_view=XsLi7CAAAAAJ:W7OEmFMy1HYC",
       "paper_url": "https://doi.org/10.48550/arXiv.2302.06706",
       "pdf_url": "http://arxiv.org/pdf/2302.06706",
@@ -38,7 +38,7 @@
       "authors": "Niharika Jain, Alberto Olmo Hernandez, Sailik Sengupta, Lydia Manikonda, Subbarao Kambhampati",
       "venue": "Artificial Intelligence 304, 103652",
       "year": 2022,
-      "citations": 133,
+      "citations": 135,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XsLi7CAAAAAJ&pagesize=100&citation_for_view=XsLi7CAAAAAJ:eQOLeE2rZwMC",
       "paper_url": "https://doi.org/10.1016/j.artint.2021.103652",
       "pdf_url": "https://doi.org/10.1016/j.artint.2021.103652"
@@ -80,7 +80,7 @@
       "authors": "A. Olmo, Ahmed S. Zamzam, A. Glaws, Ryan N. King",
       "venue": "NeurIPS Machine Learning and the Physical Sciences Workshop - 2022",
       "year": 2022,
-      "citations": 11,
+      "citations": 12,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XsLi7CAAAAAJ&pagesize=100&citation_for_view=XsLi7CAAAAAJ:Y0pCki6q_DkC",
       "paper_url": "https://arxiv.org/abs/2210.09262",
       "pdf_url": "https://arxiv.org/pdf/2210.09262",
