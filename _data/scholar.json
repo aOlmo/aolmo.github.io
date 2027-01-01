@@ -1,14 +1,14 @@
 {
   "user": "XsLi7CAAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=XsLi7CAAAAAJ&hl=en",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "publications": [
     {
       "title": "Planbench: An extensible benchmark for evaluating large language models on planning and reasoning about change",
       "authors": "Karthik Valmeekam, Matthew Marquez, A. Olmo, Sarath Sreedharan, Subbarao Kambhampati",
       "venue": "Advances in Neural Information Processing Systems 36, 38975-38987",
       "year": 2023,
-      "citations": 713,
+      "citations": 718,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XsLi7CAAAAAJ&pagesize=100&citation_for_view=XsLi7CAAAAAJ:zYLM7Y9cAGgC",
       "paper_url": "https://doi.org/10.52202/075280-1693",
       "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/7a92bcdede88c7afd108072faf5485c8-Paper-Datasets_and_Benchmarks.pdf",
@@ -59,7 +59,7 @@
       "authors": "Sarath Sreedharan, Alberto Olmo Hernandez, A. Mishra, S. Kambhampati",
       "venue": "Proceedings of the Twenty-Eighth International Joint Conference on …",
       "year": 2019,
-      "citations": 52,
+      "citations": 53,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XsLi7CAAAAAJ&pagesize=100&citation_for_view=XsLi7CAAAAAJ:YsMSGLbcyi4C",
       "paper_url": "https://doi.org/10.48550/arXiv.1903.07198",
       "pdf_url": "https://www.ijcai.org/proceedings/2019/0083.pdf",
